@@ -1,0 +1,68 @@
+{
+ "updated": "2026-12-19T14:00",
+ "node": "seymour2",
+ "limit": 3,
+ "days": 7,
+ "sample_hours": 1,
+ "state": {
+  "enabled": true,
+  "flags": "",
+  "used": 8,
+  "total": 8
+ },
+ "members": [
+  "ak••••",
+  "cw••••",
+  "da••••",
+  "ds••••",
+  "eb••••",
+  "el••••",
+  "eo••••",
+  "ew••••",
+  "gu••••",
+  "ka••••",
+  "lc••••",
+  "le••••",
+  "li••••",
+  "mc••••",
+  "mi••••",
+  "sn••••",
+  "sp••••",
+  "zh••••"
+ ],
+ "free_takers": 0,
+ "now": [
+  {
+   "user": "li••••",
+   "running": 8,
+   "queued": 47,
+   "can_take": 0,
+   "note": "capped at 2, on hold",
+   "flag": "over"
+  }
+ ],
+ "slots": [
+  "li••••",
+  "li••••",
+  "li••••",
+  "li••••",
+  "li••••",
+  "li••••",
+  "li••••",
+  "li••••"
+ ],
+ "week": [
+  {
+   "user": "li••••",
+   "gpu_hours": 604,
+   "peak": 8,
+   "over": 121
+  },
+  {
+   "user": "ew••••",
+   "gpu_hours": 102,
+   "peak": 4,
+   "over": 3
+  }
+ ]
+}
