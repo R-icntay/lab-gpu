@@ -1,0 +1,86 @@
+{
+ "updated": "2026-12-05T20:00",
+ "node": "seymour2",
+ "limit": 3,
+ "days": 7,
+ "sample_hours": 1,
+ "state": {
+  "enabled": true,
+  "flags": "",
+  "used": 6,
+  "total": 8
+ },
+ "members": [
+  "ak••••",
+  "cw••••",
+  "da••••",
+  "ds••••",
+  "eb••••",
+  "el••••",
+  "eo••••",
+  "ew••••",
+  "gu••••",
+  "ka••••",
+  "lc••••",
+  "le••••",
+  "li••••",
+  "mc••••",
+  "mi••••",
+  "sn••••",
+  "sp••••",
+  "zh••••"
+ ],
+ "free_takers": 0,
+ "now": [
+  {
+   "user": "gu••••",
+   "running": 4,
+   "queued": 0,
+   "can_take": 0,
+   "note": "",
+   "flag": "over"
+  },
+  {
+   "user": "ew••••",
+   "running": 2,
+   "queued": 0,
+   "can_take": 0,
+   "note": "",
+   "flag": ""
+  }
+ ],
+ "slots": [
+  "gu••••",
+  "gu••••",
+  "gu••••",
+  "gu••••",
+  "ew••••",
+  "ew••••"
+ ],
+ "week": [
+  {
+   "user": "gu••••",
+   "gpu_hours": 367,
+   "peak": 7,
+   "over": 36
+  },
+  {
+   "user": "zh••••",
+   "gpu_hours": 110,
+   "peak": 7,
+   "over": 20
+  },
+  {
+   "user": "ew••••",
+   "gpu_hours": 108,
+   "peak": 3,
+   "over": 0
+  },
+  {
+   "user": "el••••",
+   "gpu_hours": 106,
+   "peak": 3,
+   "over": 0
+  }
+ ]
+}
